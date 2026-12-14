@@ -47,3 +47,4 @@ data/processed/
 models/
 tmp/
 .cache/
+.env
